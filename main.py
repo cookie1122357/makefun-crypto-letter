@@ -6,7 +6,7 @@ to /output/entry.txt.
 
 import os
 
-ENTRY = "Dear future me — remember the night you bought the top because the group chat was cheering, then sold the bottom three weeks later and called it tuition? Next time, write down why you're buying before you buy. Love, the you who paid to learn it."
+ENTRY = "Dear future me — remember the night you chased the green candles, bought the top while the group chat cheered, and sold the bottom three weeks later? Write down why you're buying before you buy, or you'll pay tuition again. Love, the you who already did."
 
 LIMIT = 280
 
